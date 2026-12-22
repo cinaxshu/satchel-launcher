@@ -62,7 +62,7 @@ Satchel yeni sürüm çıkınca kendini günceller.
 
 **Ücretli mi?** Hayır. Satchel ücretsizdir.
 
-**Verilerim nerede duruyor?** Oyun ve ayar dosyaları bilgisayarında, `%APPDATA%\.yorkoz` klasöründe tutulur. Paylaşım ve bağlantı özelliklerini ayarlardan kendin açıp kapatırsın.
+**Verilerim nerede duruyor?** Oyun ve ayar dosyaları bilgisayarında, `%APPDATA%\.satchel` klasöründe tutulur. Paylaşım ve bağlantı özelliklerini ayarlardan kendin açıp kapatırsın.
 
 **Windows "tanınmayan uygulama" uyarısı veriyor.** Kurulum dosyası henüz kod imzalı değil; **Daha fazla bilgi → Yine de çalıştır** ile devam edebilirsin.
 
