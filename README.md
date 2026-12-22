@@ -71,5 +71,5 @@ Satchel yeni sürüm çıkınca kendini günceller.
 ---
 
 <p align="center">
-  <sub>Developed by (Yorkoz Dev Team)[https://yorkoz.com.tr/] · Satchel, Mojang veya Microsoft ile bağlantılı değildir.</sub>
+  <sub>Developed by <a href="(https://yorkoz.com.tr/)"><b>Yorkoz Dev Team</b></a> · Satchel, Mojang veya Microsoft ile bağlantılı değildir.</sub>
 </p>
